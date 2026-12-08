@@ -1,0 +1,28 @@
+.emi {
+  margin: 8vh auto;
+  max-width: 760px;
+  padding: clamp(20px, 4vw, 44px);
+  border: 1px solid #d7ded8;
+  border-radius: 20px;
+  color: #19382e;
+  background: #fbfcf8;
+  font: 1rem/1.5 system-ui, sans-serif;
+}
+.emi h1 { margin: 0 0 28px; font: 500 clamp(2rem, 5vw, 3rem)/1.15 Georgia, serif; }
+.emi-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+.emi-field + .emi-field { margin-top: 18px; }
+.emi-field label, .emi-result h2 { font-size: .94rem; font-weight: 600; }
+.emi-input { display: flex; align-items: center; gap: 8px; margin-top: 5px; }
+.emi-input input { width: 100%; min-width: 0; padding: 10px; font: inherit; border: 1px solid #899b90; border-radius: 6px; }
+.emi-input input:focus-visible { outline: 3px solid #41856a; outline-offset: 2px; }
+.emi-input span { min-width: 4em; color: #506559; }
+.emi-field small { display: block; margin-top: 4px; color: #98352c; }
+.emi-result { padding: 24px; border-radius: 12px; background: #154737; color: white; overflow-wrap: anywhere; }
+.emi-result h2 { margin: 0 0 8px; color: #d4e9df; }
+.emi-result strong { font: 500 clamp(1.7rem, 4vw, 2.7rem)/1.2 Georgia, serif; }
+.emi-result hr { margin: 24px 0; border: 0; border-top: 1px solid #578372; }
+.emi-result b { font-size: 1.4rem; }
+@media (max-width: 640px) {
+  .emi { margin: 16px auto; }
+  .emi-grid { grid-template-columns: 1fr; }
+}
